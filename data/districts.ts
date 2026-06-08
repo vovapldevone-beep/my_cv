@@ -76,17 +76,17 @@ export const featureItems = [
 export const reviews = [
   {
     id: 'review-1',
-    avatar: '/images/avatar-1.jpg',
+    avatar: '/images/avatars/avatar-1.png',
     rating: 5
   },
   {
     id: 'review-2',
-    avatar: '/images/avatar-2.jpg',
+    avatar: '/images/avatars/avatar-2.png',
     rating: 5
   },
   {
     id: 'review-3',
-    avatar: '/images/avatar-3.jpg',
+    avatar: '/images/avatars/avatar-3.png',
     rating: 5
   }
 ] as const

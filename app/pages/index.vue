@@ -213,9 +213,12 @@ useHead({
           <div v-for="review in reviews" :key="review.id" class="reviews__card card">
             <div class="reviews__header">
               <div class="reviews__avatar">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32">
-                  <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/>
-                </svg>
+                <img
+                  :src="review.avatar"
+                  :alt="t(`reviews.items.${review.id}.name`)"
+                  class="reviews__avatar-img"
+                  loading="lazy"
+                />
               </div>
               <div>
                 <p class="reviews__name">{{ t(`reviews.items.${review.id}.name`) }}</p>
@@ -513,12 +516,15 @@ useHead({
   width: 52px;
   height: 52px;
   border-radius: 50%;
-  background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: rgba(255, 255, 255, 0.8);
+  overflow: hidden;
   flex-shrink: 0;
+  background: var(--color-border);
+}
+
+.reviews__avatar-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .reviews__name {
