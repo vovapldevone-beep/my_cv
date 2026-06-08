@@ -1,0 +1,224 @@
+{
+  "site": {
+    "name": "Site For Your Business",
+    "city": "Warszawa"
+  },
+  "nav": {
+    "home": "Główna",
+    "portfolio": "Portfolio",
+    "services": "Usługi",
+    "about": "O mnie",
+    "reviews": "Opinie",
+    "contact": "Kontakt",
+    "cta": "Omów projekt"
+  },
+  "hero": {
+    "badge": "Strony dla biznesu, które przynoszą klientów",
+    "title": "Strony, które pracują na Twój biznes 24/7",
+    "subtitle": "Tworzę nowoczesne, szybkie i responsywne strony dla sklepów, usług i lokalnych firm. Termin realizacji: 7–14 dni.",
+    "ctaPrimary": "Otrzymaj darmowy audyt",
+    "ctaSecondary": "Zobacz przykłady",
+    "features": {
+      "timeline": "7–14 dni realizacji",
+      "responsive": "Responsywny design",
+      "seo": "Optymalizacja SEO",
+      "support": "Wsparcie po uruchomieniu"
+    }
+  },
+  "problems": {
+    "title": "Bez strony tracisz klientów każdego dnia",
+    "subtitle": "Większość klientów szuka usług online. Bez profesjonalnej strony oddajesz rynek konkurencji.",
+    "items": {
+      "visibility": {
+        "title": "Niewidoczność w Google",
+        "text": "Klienci nie mogą Cię znaleźć w wyszukiwarce"
+      },
+      "reviews": {
+        "title": "Brak opinii i case studies",
+        "text": "Bez strony trudno budować zaufanie"
+      },
+      "location": {
+        "title": "Brak na mapie",
+        "text": "Klienci nie wiedzą, gdzie jesteś"
+      },
+      "competitors": {
+        "title": "Konkurencja wygrywa",
+        "text": "Inni mają strony — Ty tracisz klientów"
+      }
+    }
+  },
+  "portfolio": {
+    "title": "Przykłady moich prac",
+    "subtitle": "Realne projekty dla lokalnych firm",
+    "demo": "Demo strony",
+    "order": "Chcę taką stronę",
+    "items": {
+      "macarons": {
+        "title": "Cukiernia „La Douceur”",
+        "description": "Strona wizytówka dla cukierni z francuskimi makaronikami w Kijowie. Minimalistyczny design, katalog smaków i zestawów prezentowych.",
+        "features": {
+          "flavors": "Katalog smaków i zestawów",
+          "orders": "Formularz zamówienia",
+          "design": "Elegancki responsywny design"
+        }
+      },
+      "ewakuator": {
+        "title": "Laweta „Autohol” — Warszawa",
+        "description": "Strona wizytówka dla pomocy drogowej w Warszawie. Nacisk na szybki kontakt 24/7, cennik i pokrycie dzielnic.",
+        "features": {
+          "contact": "Telefon i WhatsApp jednym kliknięciem",
+          "pricing": "Przejrzysty cennik usług",
+          "coverage": "Podstrony dla dzielnic miasta"
+        }
+      },
+      "delivery": {
+        "title": "Transport cargo „KargoUA”",
+        "description": "Strona wizytówka dla firmy logistycznej. Prezentacja usług, kalkulator kosztów i statystyki firmy.",
+        "features": {
+          "calculator": "Kalkulator kosztów dostawy",
+          "services": "Katalog usług transportowych",
+          "stats": "Sekcja zaufania z liczbami"
+        }
+      },
+      "carCleaning": {
+        "title": "Detailing „DetailUA”",
+        "description": "Strona wizytówka dla czyszczenia i detailingu aut w Kijowie. Rezerwacja online, galeria prac i marki premium.",
+        "features": {
+          "booking": "Rezerwacja online usługi",
+          "gallery": "Galeria przed/po",
+          "brands": "Partnerzy: Koch Chemie, Meguiar's"
+        }
+      }
+    }
+  },
+  "process": {
+    "title": "Prosty proces od pomysłu do startu",
+    "subtitle": "3 kroki — i Twoja strona jest gotowa",
+    "steps": {
+      "consultation": {
+        "title": "Konsultacja",
+        "text": "Omawiamy cele, grupę docelową i strukturę strony"
+      },
+      "design": {
+        "title": "Projekt i rozwój",
+        "text": "Tworzę design i koduję stronę zgodnie z Twoją marką"
+      },
+      "launch": {
+        "title": "Uruchomienie",
+        "text": "Publikuję stronę, konfiguruję SEO i przekazuję dostęp"
+      }
+    }
+  },
+  "features": {
+    "title": "Strona, która rozwiązuje Twoje zadania biznesowe",
+    "subtitle": "Wszystko, czego potrzebuje lokalna firma",
+    "items": {
+      "fast": {
+        "title": "Szybki start",
+        "text": "Gotowa strona w 7–14 dni"
+      },
+      "responsive": {
+        "title": "Responsywny design",
+        "text": "Idealnie wygląda na telefonie i komputerze"
+      },
+      "seo": {
+        "title": "Podstawy SEO",
+        "text": "Strona gotowa do indeksacji w Google"
+      },
+      "analytics": {
+        "title": "Analityka",
+        "text": "Podłączenie Google Analytics"
+      },
+      "support": {
+        "title": "Wsparcie techniczne",
+        "text": "Pomoc po uruchomieniu strony"
+      },
+      "simple": {
+        "title": "Bez skomplikowanych warunków",
+        "text": "Przejrzysta umowa i uczciwe ceny"
+      }
+    }
+  },
+  "reviews": {
+    "title": "Co mówią moi klienci",
+    "subtitle": "Opinie właścicieli firm, dla których tworzyłem strony",
+    "items": {
+      "review-1": {
+        "name": "Marek Kowalski",
+        "role": "Właściciel warsztatu samochodowego",
+        "text": "Strona przyniosła nam 40% więcej zapytań w pierwszym miesiącu. Profesjonalna realizacja i szybki kontakt."
+      },
+      "review-2": {
+        "name": "Anna Nowak",
+        "role": "Właścicielka salonu urody",
+        "text": "Klienci rezerwują wizyty online — oszczędzam godziny na telefonach. Polecam każdemu przedsiębiorcy."
+      },
+      "review-3": {
+        "name": "Piotr Wiśniewski",
+        "role": "Właściciel sklepu meblowego",
+        "text": "Katalog produktów wygląda świetnie, strona ładuje się błyskawicznie. Współpraca bezproblemowa."
+      }
+    }
+  },
+  "pricing": {
+    "title": "Przejrzyste taryfy bez ukrytych opłat",
+    "subtitle": "Wybierz pakiet dopasowany do Twojego biznesu",
+    "popular": "Popularny",
+    "from": "od",
+    "currency": "€",
+    "order": "Zamów",
+    "plans": {
+      "start": {
+        "name": "Start",
+        "description": "Idealny na start dla małej firmy"
+      },
+      "business": {
+        "name": "Business",
+        "description": "Najlepszy wybór dla rozwijającego się biznesu"
+      },
+      "store": {
+        "name": "Sklep",
+        "description": "Pełna strona z funkcjami e-commerce"
+      }
+    },
+    "features": {
+      "pages": "Do 5 stron",
+      "responsive": "Responsywny design",
+      "contact": "Formularz kontaktowy",
+      "seo": "Podstawowe SEO",
+      "blog": "Sekcja blog / aktualności",
+      "analytics": "Google Analytics",
+      "ecommerce": "Koszyk i płatności",
+      "support": "30 dni wsparcia"
+    }
+  },
+  "contact": {
+    "title": "Gotowy omówić swój projekt?",
+    "greeting": "Cześć, tworzę strony dla firm, które chcą więcej klientów",
+    "bio": "Jestem web developerem z {city}. Pomagam lokalnym firmom zaistnieć online — od prostych wizytówek po sklepy internetowe.",
+    "formTitle": "Napisz do mnie",
+    "name": "Imię",
+    "business": "Link do firmy / branża",
+    "phone": "Telefon",
+    "submit": "Otrzymaj konsultację",
+    "callNow": "Zadzwoń teraz",
+    "messengers": "Napisz na komunikatorze"
+  },
+  "footer": {
+    "copyright": "© {year} {name}. Wszelkie prawa zastrzeżone.",
+    "madeIn": "Tworzone z pasją w {city}"
+  },
+  "sticky": {
+    "call": "Zadzwoń"
+  },
+  "kontakt": {
+    "title": "Kontakt",
+    "subtitle": "Skontaktuj się ze mną — odpowiem w ciągu 24 godzin"
+  },
+  "meta": {
+    "homeTitle": "Site For Your Business — Strony internetowe dla firm",
+    "homeDescription": "Profesjonalne strony internetowe dla lokalnych firm w Warszawie. Szybka realizacja, SEO, responsywny design.",
+    "contactTitle": "Kontakt — Site For Your Business",
+    "contactDescription": "Skontaktuj się, aby omówić swój projekt strony internetowej."
+  }
+}
